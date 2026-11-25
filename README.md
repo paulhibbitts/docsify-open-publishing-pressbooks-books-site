@@ -1,0 +1,15 @@
+# Books from Pressbooks – Moved to Docsify-This
+
+> Four open books from Pressbooks, brought into Grav Open Publishing Space by the [Grav Pressbooks Converter](https://grav-pressbooks-converter.hibbittsdesign.org), then moved to [Docsify-This](https://docsify-this.net/#/) as plain Markdown pages by the [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org) – together as one site, with a Guides page.
+
+View it as a website: https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/docsify-open-publishing-pressbooks-sites/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&pagination=true&searchbox=true&collapsibleSidebarGroups=true&collapseSidebarGroups=true&dark-mode=auto&name=Books%20from%20Pressbooks&edit-link=https://raw.githubusercontent.com/paulhibbitts/docsify-open-publishing-pressbooks-sites/main/home.md&edit-link-text=This%20page%20as%20Markdown&edit-link-emoji=:page_facing_up:
+
+These pages are the bridge's output as it is, shown like a site of several guides in Open Publishing Space: the home page is the Guides page, with a card for each book. Each book has its own home page, with its cover, title, authors and licence, then a card for each part. A book's sidebar starts with its name, linked to its home, then lists its parts and pages, and Previous/Next follows the pages in order.
+
+- `home.md` – the Guides page, with a card for each book
+- `universal-design-for-learning/` – [Universal Design for Learning (UDL) for Inclusion, Diversity, Equity, and Accessibility (IDEA) 2nd Edition](https://ecampusontario.pressbooks.pub/universaldesign2/) by Darla Benton Kearney, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- `principles-of-social-psychology/` – [Principles of Social Psychology – 1st International H5P Edition](https://opentextbc.ca/socialpsychology/) by Dr. Rajiv Jhangiani and Dr. Hammond Tarry, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `teaching-in-a-digital-age/` – [Teaching in a Digital Age: Third Edition](https://pressbooks.bccampus.ca/tonybates/) by A.W. (Tony) Bates, licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- `presenter-toolkit/` – [Presenter Toolkit: Creating and Facilitating an Accessible Presentation](https://opentextbc.ca/presentertoolkit/) by Rebecca Shortt, published by BCcampus and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Each book is also available on its own: [UDL](https://github.com/paulhibbitts/docsify-open-publishing-pressbooks-udl-site), [Principles of Social Psychology](https://github.com/paulhibbitts/docsify-open-publishing-pressbooks-posp-site), [Teaching in a Digital Age](https://github.com/paulhibbitts/docsify-open-publishing-pressbooks-tiada-site) and [Presenter Toolkit](https://github.com/paulhibbitts/docsify-open-publishing-pressbooks-pt-site). H5P activities are embedded from Pressbooks, and images stay on Pressbooks, as in the Grav versions.
