@@ -4,7 +4,7 @@ Four open books, converted from Pressbooks and published with Docsify-This
 
 Each book was brought from Pressbooks into Grav Open Publishing Space by the Grav Pressbooks Converter, then moved to plain Markdown pages by the Grav Docsify Bridge.
 
-<div class="card-list">
+<div class="card-list card-images-portrait">
 
 <div class="card">
 
