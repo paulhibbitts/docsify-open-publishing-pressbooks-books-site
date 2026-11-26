@@ -32,18 +32,6 @@ Each book was brought from Pressbooks into Grav Open Publishing Space by the Gra
 
 <div class="card">
 
-![](teaching-in-a-digital-age/TeachingDigitalAgeCoverForWeb-768x994.jpg ":no-zoom")
-
-## [Teaching in a Digital Age: Third Edition - General](teaching-in-a-digital-age/README.md) <!-- {docsify-ignore} -->
-
-Guidelines for designing teaching and learning
-
-<small>A.W. (Tony) Bates<br></small>
-
-</div>
-
-<div class="card">
-
 ![](presenter-toolkit/presenter-toolkit-cover.jpg ":no-zoom")
 
 ## [Presenter Toolkit](presenter-toolkit/README.md) <!-- {docsify-ignore} -->
@@ -51,6 +39,18 @@ Guidelines for designing teaching and learning
 Creating and Facilitating an Accessible Presentation
 
 <small>Rebecca Shortt<br></small>
+
+</div>
+
+<div class="card">
+
+![](teaching-in-a-digital-age/TeachingDigitalAgeCoverForWeb-768x994.jpg ":no-zoom")
+
+## [Teaching in a Digital Age: Third Edition - General](teaching-in-a-digital-age/README.md) <!-- {docsify-ignore} -->
+
+Guidelines for designing teaching and learning
+
+<small>A.W. (Tony) Bates<br></small>
 
 </div>
 
