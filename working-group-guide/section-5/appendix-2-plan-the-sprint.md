@@ -28,7 +28,7 @@ Questions to Consider
 
 ## Determine your sprint team
 
-Roles in a sprint vary depending on the context, as does the number of participants. In “How to Solve Big Problems and Test New Ideas in Just Five Days” the authors suggest that the ideal number of sprint participants is six in order to come to decisions about content relatively quickly. Running an effective sprint requires both a number of content creators and a support team that may include facilitators, technical support, a librarian, and students. For more information on the tasks and duties for each of these roles, see this [documentation on sprint roles](https://wiki.ubc.ca/Documentation:Open_Case_Studies/Sprint/Toolkit_Roles).
+Roles in a sprint vary depending on the context, as does the number of participants. In “How to Solve Big Problems and Test New Ideas in Just Five Days” the authors suggest that the ideal number of sprint participants is six in order to come to decisions about content relatively quickly.[^1] Running an effective sprint requires both a number of content creators and a support team that may include facilitators, technical support, a librarian, and students. For more information on the tasks and duties for each of these roles, see this [documentation on sprint roles](https://wiki.ubc.ca/Documentation:Open_Case_Studies/Sprint/Toolkit_Roles).
 
 Questions to Consider
 
@@ -75,3 +75,5 @@ Below are a couple of examples of different learning platforms that you may use 
 #### Google Docs
 
 [Google Docs](https://www.google.ca/docs/about/) is a platform that many participants are familiar with and one that has great features for up to fifty real-time collaborators, including collaborative document writing, commenting, suggested changes, and the ability to easily add users and share.
+
+[^1]: Jake Knapp, John Zeratsky, and Braden Kowitz, Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days (New York: Simon & Schuster, 2016).

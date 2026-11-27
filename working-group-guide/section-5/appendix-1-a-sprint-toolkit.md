@@ -27,7 +27,7 @@ The principles at the heart of an effective sprint process have been well define
 - **Commitment**. Commit to the sprint process, timeline, and goals.
 - **Openness**. Highlight where help is needed and identify blocks to progress during the sprint work.
 - **Respect**. All contributors have a purpose and all contributions are valued.
-- **Courage**. Have the courage to change direction if called for and the courage to open up to new ways of thinking surfaced by the group.
+- **Courage**. Have the courage to change direction if called for and the courage to open up to new ways of thinking surfaced by the group.[^1]
 
 ## Book sprints
 
@@ -62,3 +62,5 @@ Examples: [Open Case Studies Sprint](http://blogs.ubc.ca/chendricks/2016/06/16/o
 #### Media Attributions
 
 - A Sprint Process © Lucas Wright is licensed under a [CC BY (Attribution)](https://creativecommons.org/licenses/by/4.0/) license
+
+[^1]: Dave West, "Updates to the Scrum Guide: The 5 Scrum values take center stage," Scrum.org, https://www.scrum.org/resources/blog/5-scrum-values-take-center-stage (accessed February 14, 2019).

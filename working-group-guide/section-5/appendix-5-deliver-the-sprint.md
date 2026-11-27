@@ -1,6 +1,6 @@
 # Appendix 5: Deliver the Sprint
 
-Now that you have gone through the groundwork to plan and set up a successful sprint, let’s take a look at the process for a sprint itself. Depending on the context and goals, there are different stages that you can include in a book or resource sprint. We have adapted the structure framework described by D. Berry and M. Dieter:
+Now that you have gone through the groundwork to plan and set up a successful sprint, let’s take a look at the process for a sprint itself. Depending on the context and goals, there are different stages that you can include in a book or resource sprint. We have adapted the structure framework described by D. Berry and M. Dieter:[^1]
 
 1. **Set the stage**.
 2. **Begin concept mapping**. Develop themes, concepts, ideas, develop ownership, etc.
@@ -110,3 +110,5 @@ Arthur Gill Green, a geography instructor who participated in the geography text
 #### Media Attributions
 
 - Sprint Elements © Lucas Wright is licensed under a [CC BY (Attribution)](https://creativecommons.org/licenses/by/4.0/) license
+
+[^1]: David M. Berry and Michael Dieter, "Everything you wanted to know...," BookSprints, https://www.booksprints.net/2012/09/10/everything-you-wanted-to-know/ (accessed February 28, 2019).

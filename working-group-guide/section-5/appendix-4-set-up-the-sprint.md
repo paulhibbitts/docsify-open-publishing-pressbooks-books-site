@@ -48,7 +48,7 @@ When setting up the room, there are a number of different materials you can use 
 
 #### Kanban board
 
-A [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) is a tool that is used in agile development to keep track of backlogs and the progress of tasks from initiation to completion. In resource sprints, Kanban boards can be used to indicate what is being worked on, what stage each element of the resource is at, what still needs to be developed, and what is ready for review. Have participants use sticky notes during the session to keep track of both tasks and processes.
+A [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) is a tool that is used in agile development to keep track of backlogs and the progress of tasks from initiation to completion. In resource sprints, Kanban boards can be used to indicate what is being worked on, what stage each element of the resource is at, what still needs to be developed, and what is ready for review. Have participants use sticky notes during the session to keep track of both tasks and processes.[^1]
 
 <figure>
 <img src="https://opentextbc.ca/workinggroupguide/wp-content/uploads/sites/235/2018/10/800px-Simple-kanban-board--300x179.jpg" alt="A Kanban board divided into three columns: To Do, Doing, and Done">
@@ -67,3 +67,5 @@ A parking lot is a space for the sprint team to record topics, themes, and ideas
 
 - [Learning Objectives InfoBox (1)](https://wiki.ubc.ca/File:LearningObjectivesInfoBox.jpg) © Lucas Wright is licensed under a [CC BY (Attribution)](https://creativecommons.org/licenses/by/4.0/) license
 - [Simple kanban board](https://commons.wikimedia.org/wiki/File:Simple-kanban-board-.jpg) © Jeff.lasovski is licensed under a [CC BY-SA (Attribution ShareAlike)](https://creativecommons.org/licenses/by-sa/4.0/) license
+
+[^1]: "Kanban board," Wikipedia, https://en.wikipedia.org/wiki/Kanban_board (accessed January 25, 2019).
