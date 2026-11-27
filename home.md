@@ -1,6 +1,6 @@
 # Books from Pressbooks
 
-Four open books, converted from Pressbooks and published with Docsify-This
+Six open books, converted from Pressbooks and published with Docsify-This
 
 Each book was brought from Pressbooks into Grav Open Publishing Space by the Grav Pressbooks Converter, then moved to plain Markdown pages by the Grav Docsify Bridge.
 
@@ -51,6 +51,30 @@ Creating and Facilitating an Accessible Presentation
 Guidelines for designing teaching and learning
 
 <small>A.W. (Tony) Bates<br></small>
+
+</div>
+
+<div class="card">
+
+![](graphic-design-and-print-production-fundamentals/OTB098-01-Graphic-Design-and-Print-Production-Fundamentals-COVER-STORE-768x994.jpg ":no-zoom")
+
+## [Graphic Design and Print Production Fundamentals](graphic-design-and-print-production-fundamentals/README.md) <!-- {docsify-ignore} -->
+
+
+
+<small>Graphic Communications Open Textbook Collective<br></small>
+
+</div>
+
+<div class="card">
+
+![](working-group-guide/552052150-resource-covers-working-group-guide-768x994.png ":no-zoom")
+
+## [Working Group Guide](working-group-guide/README.md) <!-- {docsify-ignore} -->
+
+Establish, run, and sustain an open working group
+
+<small>Lucas Wright and Krista Lambert<br></small>
 
 </div>
 
