@@ -22,7 +22,7 @@ While the above definition and list should give you an overview of the type of p
 
 To help answer the question “Why open?,” please watch this TedX Talk from Dr. David Wiley (15 minutes) and read the article [Openness in Education \[PDF\]](https://library.educause.edu/~/media/files/library/2012/5/pub72036-pdf.pdf) by David Wiley and Cable Green.
 
-> **Embedded content:** [TEDxNYED - David Wiley - 03/06/10](https://opentextbc.ca/workinggroupguide/?p=4#oembed-2) (on the original Pressbooks page)
+<div class="video-container-16by9"><iframe src="https://www.youtube-nocookie.com/embed/Rb0syrgsH6M" title="Video" frameborder="0" allowfullscreen="true"></iframe></div>
 
 ## What is open educational practice?
 
